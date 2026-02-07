@@ -1,8 +1,8 @@
-% % writefile phone.cu
+//%%writefile phone.cu
 #include <bits/stdc++.h>
 #include <cuda.h>
 
-    using namespace std;
+using namespace std;
 
 struct Contact
 {
